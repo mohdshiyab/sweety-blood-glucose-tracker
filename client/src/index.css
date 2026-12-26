@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --color-canvas: #f7f8f6;
+  --color-surface: #ffffff;
+  --color-border-subtle: #e5e8e4;
+  --color-ink: #14211e;
+  --color-ink-muted: #556560;
+  --color-brand: #0f766e;
+  --color-brand-hover: #0d625c;
+  --color-brand-soft: #eaf5f3;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth keyboard focus rings */
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+/* Remove native select arrows consistently (including Chromium base-select ::picker-icon) */
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+select::picker-icon {
+  display: none;
+}
+
+select::-ms-expand {
+  display: none;
+}
